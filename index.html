@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sakresh Mahileswaran | Resume</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #eef2f3;
+      color: #344451;
+      font: 1rem/1.55 Arial, sans-serif;
+    }
+    main {
+      max-width: 840px;
+      margin: 3rem auto;
+      padding: clamp(1.5rem, 6vw, 4rem);
+      background: white;
+      border-top: 6px solid #147269;
+      box-shadow: 0 8px 32px #182d4010;
+    }
+    h1, h3, p, ul { margin: 0; }
+    h1 {
+      font: bold clamp(1.8rem, 6vw, 3.25rem)/1.1 Georgia, serif;
+      letter-spacing: -.035em;
+      color: #172e41;
+    }
+    header p { margin: .5rem 0 1rem; color: #147269; font-size: 1.2rem; }
+    address, .entry {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .25rem 1.5rem;
+      font-style: normal;
+      font-size: .93rem;
+    }
+    section { margin-top: 2rem; border-top: 1px solid #ced9dc; }
+    h2 {
+      margin: 1.25rem 0 .75rem;
+      color: #11665e;
+      font-size: .85rem;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+    }
+    .entry { justify-content: space-between; align-items: baseline; }
+    h3 { font-size: 1.08rem; color: #172e41; }
+    ul { padding-left: 1.25rem; margin-top: .5rem; }
+    li::marker { color: #147269; }
+    @media (max-width: 840px) {
+      main { margin: 0; }
+      address { flex-direction: column; }
+    }
+    @media print {
+      body { background: white; font-size: 11pt; }
+      main { margin: 0; padding: 0; border: 0; box-shadow: none; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Replace the bracketed text with your details before sharing. -->
+  <main>
+    <header>
+      <h1>Sakresh Mahileswaran</h1>
+      <p>[Professional title]</p>
+      <address>
+        <span>[City, Province]</span>
+        <span>[Email address]</span>
+        <span>[Phone number]</span>
+      </address>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>[Describe your area of expertise and one achievement relevant to the role you want.]</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="entry">
+        <h3>[Job title] &middot; [Company]</h3>
+        <span>[Start date] &ndash; [End date]</span>
+      </div>
+      <ul>
+        <li>[Describe a project you worked on and your contribution.]</li>
+        <li>[Explain what improved as a result, using numbers where available.]</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <h3>[Degree or diploma] in [Field of study]</h3>
+        <span>[Graduation year]</span>
+      </div>
+      <p>[School or university]</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <p>[Skill 1] &middot; [Skill 2] &middot; [Skill 3] &middot; [Skill 4]</p>
+    </section>
+  </main>
+</body>
+</html>
